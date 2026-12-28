@@ -1,0 +1,12 @@
+DetectionRings bundles (in the "-with-BepInEx" download only) the following, unmodified:
+
+BepInEx 5.4.23.6 - https://github.com/BepInEx/BepInEx
+  License: LGPL-2.1. Source code and license: https://github.com/BepInEx/BepInEx/blob/master/LICENSE
+
+HarmonyX (0Harmony.dll) - https://github.com/BepInEx/HarmonyX - MIT License
+MonoMod (MonoMod.*.dll) - https://github.com/MonoMod/MonoMod - MIT License
+Mono.Cecil (Mono.Cecil*.dll) - https://github.com/jbevain/cecil - MIT License
+Unity Doorstop (winhttp.dll) - https://github.com/NeighTools/UnityDoorstop - LGPL-2.1
+
+DetectionRings itself does not include any Sea Power code or assets; it reads the game's data at run time.
+Thanks to SeaPowerBorders (github.com/struckl/SeaPowerBorders) for showing how Sea Power's tactical map can be extended.
